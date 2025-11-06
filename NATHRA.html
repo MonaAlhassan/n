@@ -1,0 +1,894 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2299.77">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1"><span class="Apple-converted-space"> </span>&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;@view-transition { navigation: auto; }&lt;/style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="/_sdk/data_sdk.js" type="text/javascript"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.tailwindcss.com" type="text/javascript"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space"> </span>&lt;/head&gt;</p>
+<p class="p1"><span class="Apple-converted-space"> </span>&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;img src="https://drive.google.com/file/d/1hFIZ4ufl412hnL_-QqF3T7WpW61fTX1Q/view?usp=sharing" alt="NATHRA Logo" ... &lt;img src="https://example.com/my-logo.png" alt="NATHRA Logo" ... &lt;!doctype html&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;AI Health - Nodal AI for Tracking and Health Risk Assessment&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="/_sdk/element_sdk.js"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800;900&amp;amp;family=Inter:wght@400;500;600&amp;amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>html, body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, #ffffff 0%, #F8FAFC 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #0A1A2F;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.header {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.95);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(10px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1.5rem 5%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 1000;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 2px 20px rgba(10, 26, 47, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.logo {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Red Hat Display', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 900;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #0A1A2F;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: -0.5px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav a {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #0A1A2F;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: color 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav a:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #157ABC;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 14rem 5% 6rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-icon {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 120px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 120px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto 2.5rem auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>filter: drop-shadow(0 10px 30px rgba(21, 122, 188, 0.2));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-tagline {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Red Hat Display', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 3.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 900px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #0A1A2F 0%, #157ABC 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-background-clip: text;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-text-fill-color: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-clip: text;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-subtitle {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #475569;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 700px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.7;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 5rem 5%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Red Hat Display', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #0A1A2F;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-description {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.description-title {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Red Hat Display', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #0A1A2F;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.description-text {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #475569;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 700px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stats-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.7);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(10px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(21, 122, 188, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 8px 32px rgba(10, 26, 47, 0.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.3s ease, box-shadow 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-card:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-5px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 12px 40px rgba(21, 122, 188, 0.15);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-number {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Red Hat Display', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #157ABC;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #475569;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.statement {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #0A1A2F;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 900px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, rgba(21, 122, 188, 0.05) 0%, rgba(10, 26, 47, 0.05) 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-left: 4px solid #157ABC;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.7;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tech-intro {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 3.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tech-intro-text {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #475569;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 800px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.features-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(4, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 1024px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.features-grid {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: repeat(2, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.features-grid {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feature-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 4px 20px rgba(20, 184, 166, 0.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(20, 184, 166, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feature-card::before {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 3px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(90deg, #14B8A6 0%, #157ABC 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: opacity 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feature-card:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-8px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 12px 40px rgba(20, 184, 166, 0.15);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: rgba(20, 184, 166, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feature-card:hover::before {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feature-icon-wrapper {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 72px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 72px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, rgba(20, 184, 166, 0.1) 0%, rgba(21, 122, 188, 0.1) 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto 1.5rem auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feature-icon {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feature-title {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #0A1A2F;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: -0.02em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.feature-description {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #64748B;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.impact-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.impact-grid {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.impact-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #157ABC 0%, #0A1A2F 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 8px 32px rgba(21, 122, 188, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.impact-card:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-5px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.impact-icon {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 56px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 56px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto 1.5rem auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.impact-title {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Red Hat Display', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.impact-description {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.7;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.95;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 600px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 8px 32px rgba(10, 26, 47, 0.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 2px solid #157ABC;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-subtitle {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #475569;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-group {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-group label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #0A1A2F;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-group input,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-group textarea {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 2px solid #E2E8F0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: border-color 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-group input:focus,</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-group textarea:focus {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: #157ABC;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.form-group textarea {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>resize: vertical;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 120px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.submit-btn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #157ABC 0%, #0A1A2F 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Red Hat Display', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.2s ease, box-shadow 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.submit-btn:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-2px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 8px 24px rgba(21, 122, 188, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.submit-btn:active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(0);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.success-message {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, rgba(21, 122, 188, 0.1) 0%, rgba(10, 26, 47, 0.1) 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 2px solid #157ABC;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #0A1A2F;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero-tagline {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero-subtitle {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.stat-number {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.statement {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header class="header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;div class="logo"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;nav class="nav"&gt;&lt;a href="#home"&gt;Home&lt;/a&gt; &lt;a href="#why"&gt;Why NATHRA&lt;/a&gt; &lt;a href="#technology"&gt;Technology&lt;/a&gt; &lt;a href="#impact"&gt;Impact&lt;/a&gt; &lt;a href="#contact"&gt;Contact&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="home" class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;div class="hero-icon"&gt;&lt;img src="PASTE_YOUR_LOGO_URL_HERE" alt="NATHRA Logo" onerror="this.src=''; this.alt='Logo failed to load'; this.style.display='none';" style="width: 100%; height: 100%; object-fit: contain;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;h1 class="hero-tagline" id="hero-tagline"&gt;Predicting Health Risks Before They Happen&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;p class="hero-subtitle" id="hero-subtitle"&gt;AI-powered nodal intelligence for proactive healthcare and early intervention across Saudi Arabia&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="why" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;h2 class="section-title" id="why-title"&gt;Why AI Health&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;div class="section-description"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3 class="description-title"&gt;Noncommunicable Diseases Are a Growing Threat&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="description-text"&gt;Affecting millions, causing deaths, and costing billions&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;div class="stats-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="stat-number"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>1 in 4</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="stat-label"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>People affected by chronic diseases</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="stat-number"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>73%</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="stat-label"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Of all deaths from NCDs</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="stat-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="stat-number"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>91.6B</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="stat-label"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Annual healthcare cost</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;div class="statement" id="why-statement"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Despite massive spending, healthcare remains reactive — diagnosing and treating too late.</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="technology" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;h2 class="section-title" id="tech-title"&gt;Our Technology&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;div class="tech-intro"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="tech-intro-text"&gt;NATHRA is currently developing an AI-driven framework designed to analyze large-scale health data and identify early disease risk patterns before symptoms appear.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;div class="features-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="feature-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="feature-icon-wrapper"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;svg class="feature-icon" viewbox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;defs&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;lineargradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">         </span>&lt;stop offset="0%" style="stop-color:#14B8A6;stop-opacity:1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">         </span>&lt;stop offset="100%" style="stop-color:#157ABC;stop-opacity:1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/lineargradient&gt;</p>
+<p class="p1"><span class="Apple-converted-space">       </span>&lt;/defs&gt; &lt;!-- Open book --&gt; &lt;path d="M8 12 L8 36 C8 38 10 40 12 40 L22 40 C23 40 24 39 24 38 L24 14 C24 13 23 12 22 12 L12 12 C10 12 8 12 8 12 Z" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;path d="M40 12 L40 36 C40 38 38 40 36 40 L26 40 C25 40 24 39 24 38 L24 14 C24 13 25 12 26 12 L36 12 C38 12 40 12 40 12 Z" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;!-- Book spine --&gt; &lt;path d="M24 12 L24 40" stroke="url(#grad1)" stroke-width="2" /&gt; &lt;!-- Text lines --&gt; &lt;path d="M12 18 L20 18" stroke="url(#grad1)" stroke-width="1.5" stroke-linecap="round" /&gt; &lt;path d="M12 22 L18 22" stroke="url(#grad1)" stroke-width="1.5" stroke-linecap="round" /&gt; &lt;path d="M12 26 L20 26" stroke="url(#grad1)" stroke-width="1.5" stroke-linecap="round" /&gt; &lt;path d="M28 18 L36 18" stroke="url(#grad1)" stroke-width="1.5" stroke-linecap="round" /&gt; &lt;path d="M28 22 L34 22" stroke="url(#grad1)" stroke-width="1.5" stroke-linecap="round" /&gt; &lt;path d="M28 26 L36 26" stroke="url(#grad1)" stroke-width="1.5" stroke-linecap="round" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;h3 class="feature-title"&gt;Evidence-Based Insights&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;p class="feature-description"&gt;Built on cutting-edge research and designed to be validated using real-world health data from diverse populations and healthcare systems.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="feature-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="feature-icon-wrapper"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;svg class="feature-icon" viewbox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;!-- Pulse line --&gt; &lt;path d="M4 24 L12 24 L16 12 L20 36 L24 8 L28 32 L32 16 L36 24 L44 24" stroke="url(#grad1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" /&gt; &lt;!-- Heart rate dots --&gt; &lt;circle cx="16" cy="12" r="1.5" fill="url(#grad1)" /&gt; &lt;circle cx="20" cy="36" r="1.5" fill="url(#grad1)" /&gt; &lt;circle cx="24" cy="8" r="1.5" fill="url(#grad1)" /&gt; &lt;circle cx="28" cy="32" r="1.5" fill="url(#grad1)" /&gt; &lt;circle cx="32" cy="16" r="1.5" fill="url(#grad1)" /&gt; &lt;!-- Grid lines for monitoring --&gt; &lt;path d="M8 8 L8 40" stroke="url(#grad1)" stroke-width="0.5" opacity="0.3" /&gt; &lt;path d="M16 8 L16 40" stroke="url(#grad1)" stroke-width="0.5" opacity="0.3" /&gt; &lt;path d="M24 8 L24 40" stroke="url(#grad1)" stroke-width="0.5" opacity="0.3" /&gt; &lt;path d="M32 8 L32 40" stroke="url(#grad1)" stroke-width="0.5" opacity="0.3" /&gt; &lt;path d="M40 8 L40 40" stroke="url(#grad1)" stroke-width="0.5" opacity="0.3" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;h3 class="feature-title"&gt;Real-Time Analysis&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;p class="feature-description"&gt;Will process millions of health data points in real-time to detect emerging risk patterns and trends across populations.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="feature-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="feature-icon-wrapper"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;svg class="feature-icon" viewbox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;!-- Input layer --&gt; &lt;circle cx="8" cy="16" r="3" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;circle cx="8" cy="24" r="3" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;circle cx="8" cy="32" r="3" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;!-- Hidden layer --&gt; &lt;circle cx="24" cy="12" r="3" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;circle cx="24" cy="20" r="3" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;circle cx="24" cy="28" r="3" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;circle cx="24" cy="36" r="3" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;!-- Output layer --&gt; &lt;circle cx="40" cy="20" r="3" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;circle cx="40" cy="28" r="3" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;!-- Connections --&gt; &lt;path d="M11 16 L21 12" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M11 16 L21 20" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M11 24 L21 20" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M11 24 L21 28" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M11 32 L21 28" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M11 32 L21 36" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M27 12 L37 20" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M27 20 L37 20" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M27 28 L37 28" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M27 36 L37 28" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;!-- Node centers --&gt; &lt;circle cx="8" cy="16" r="1" fill="url(#grad1)" /&gt; &lt;circle cx="8" cy="24" r="1" fill="url(#grad1)" /&gt; &lt;circle cx="8" cy="32" r="1" fill="url(#grad1)" /&gt; &lt;circle cx="24" cy="12" r="1" fill="url(#grad1)" /&gt; &lt;circle cx="24" cy="20" r="1" fill="url(#grad1)" /&gt; &lt;circle cx="24" cy="28" r="1" fill="url(#grad1)" /&gt; &lt;circle cx="24" cy="36" r="1" fill="url(#grad1)" /&gt; &lt;circle cx="40" cy="20" r="1" fill="url(#grad1)" /&gt; &lt;circle cx="40" cy="28" r="1" fill="url(#grad1)" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;h3 class="feature-title"&gt;Predictive Modeling&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;p class="feature-description"&gt;Leverages advanced machine learning algorithms to forecast disease risk and support early, targeted prevention strategies.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="feature-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="feature-icon-wrapper"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;svg class="feature-icon" viewbox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;!-- Person 1 --&gt; &lt;circle cx="16" cy="16" r="4" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;path d="M8 32 C8 28 12 24 16 24 C20 24 24 28 24 32 L24 36 L8 36 L8 32 Z" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;!-- Person 2 --&gt; &lt;circle cx="32" cy="16" r="4" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;path d="M24 32 C24 28 28 24 32 24 C36 24 40 28 40 32 L40 36 L24 36 L24 32 Z" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;!-- Person 3 (center, slightly lower) --&gt; &lt;circle cx="24" cy="20" r="4" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;path d="M16 36 C16 32 20 28 24 28 C28 28 32 32 32 36 L32 40 L16 40 L16 36 Z" stroke="url(#grad1)" stroke-width="2" fill="none" /&gt; &lt;!-- Connection lines --&gt; &lt;path d="M20 16 L28 16" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M18 20 L22 20" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt; &lt;path d="M26 20 L30 20" stroke="url(#grad1)" stroke-width="1.5" opacity="0.6" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;h3 class="feature-title"&gt;Population Health&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;p class="feature-description"&gt;Aims to scale prevention efforts across entire populations while maintaining personalized care recommendations for individuals.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="impact" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;h2 class="section-title" id="impact-title"&gt;Our Impact&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;div class="impact-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="impact-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;svg class="impact-icon" viewbox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;!-- Shield outline --&gt; &lt;path d="M28 8 L40 12 L40 26 C40 36 28 44 28 44 C28 44 16 36 16 26 L16 12 L28 8 Z" stroke="white" stroke-width="3" fill="none" /&gt; &lt;!-- Cross symbol inside shield --&gt; &lt;path d="M28 18 L28 34" stroke="white" stroke-width="2.5" stroke-linecap="round" /&gt; &lt;path d="M20 26 L36 26" stroke="white" stroke-width="2.5" stroke-linecap="round" /&gt; &lt;!-- Small heart in center --&gt; &lt;path d="M25 22 C25 20 27 20 28 22 C29 20 31 20 31 22 C31 24 28 26 28 26 C28 26 25 24 25 22 Z" fill="white" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;h3 class="impact-title"&gt;Improved Health&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;p class="impact-description"&gt;Early detection and prevention strategies can improve population health outcomes and quality of life.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="impact-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;svg class="impact-icon" viewbox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;!-- Lightbulb outline --&gt; &lt;path d="M28 8 C22 8 18 12 18 18 C18 22 20 25 22 27 L22 32 L34 32 L34 27 C36 25 38 22 38 18 C38 12 34 8 28 8 Z" stroke="white" stroke-width="3" fill="none" /&gt; &lt;!-- Lightbulb base --&gt; &lt;path d="M24 32 L32 32 L32 36 L24 36 Z" stroke="white" stroke-width="3" fill="none" /&gt; &lt;path d="M26 36 L30 36 L30 40 L26 40 Z" stroke="white" stroke-width="3" fill="none" /&gt; &lt;!-- Light rays --&gt; &lt;path d="M28 4 L28 8" stroke="white" stroke-width="2" stroke-linecap="round" /&gt; &lt;path d="M42 18 L38 18" stroke="white" stroke-width="2" stroke-linecap="round" /&gt; &lt;path d="M14 18 L18 18" stroke="white" stroke-width="2" stroke-linecap="round" /&gt; &lt;path d="M38.5 8.5 L36 11" stroke="white" stroke-width="2" stroke-linecap="round" /&gt; &lt;path d="M17.5 8.5 L20 11" stroke="white" stroke-width="2" stroke-linecap="round" /&gt; &lt;!-- Filament --&gt; &lt;path d="M25 15 L31 21" stroke="white" stroke-width="1.5" stroke-linecap="round" /&gt; &lt;path d="M31 15 L25 21" stroke="white" stroke-width="1.5" stroke-linecap="round" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;h3 class="impact-title"&gt;Smarter Prevention&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;p class="impact-description"&gt;Preliminary model testing shows up to 90% prediction accuracy in identifying 5-year disease risk, supporting data-driven, targeted prevention at scale.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="impact-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;svg class="impact-icon" viewbox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;!-- Calculator/Chart icon for cost analysis --&gt; &lt;rect x="16" y="12" width="24" height="32" rx="3" stroke="white" stroke-width="3" fill="none" /&gt; &lt;!-- Screen area --&gt; &lt;rect x="20" y="16" width="16" height="6" rx="1" fill="white" /&gt; &lt;!-- Calculator buttons --&gt; &lt;circle cx="22" cy="28" r="1.5" fill="white" /&gt; &lt;circle cx="28" cy="28" r="1.5" fill="white" /&gt; &lt;circle cx="34" cy="28" r="1.5" fill="white" /&gt; &lt;circle cx="22" cy="34" r="1.5" fill="white" /&gt; &lt;circle cx="28" cy="34" r="1.5" fill="white" /&gt; &lt;circle cx="34" cy="34" r="1.5" fill="white" /&gt; &lt;circle cx="22" cy="40" r="1.5" fill="white" /&gt; &lt;circle cx="28" cy="40" r="1.5" fill="white" /&gt; &lt;circle cx="34" cy="40" r="1.5" fill="white" /&gt; &lt;!-- Downward trending arrow --&gt; &lt;path d="M8 20 L12 28 L6 28 Z" fill="white" /&gt; &lt;path d="M8 20 L8 28" stroke="white" stroke-width="2" stroke-linecap="round" /&gt; &lt;!-- Cost reduction symbol --&gt; &lt;path d="M44 20 L48 28 L50 28 L46 20 Z" fill="white" /&gt; &lt;path d="M44 20 L44 28" stroke="white" stroke-width="2" stroke-linecap="round" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;h3 class="impact-title"&gt;Reduced Costs&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;p class="impact-description"&gt;Proactive care helps lower healthcare spending by reducing expensive late-stage treatments.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="contact" class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;h2 class="section-title" id="contact-title"&gt;Get in Touch&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;div class="contact-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="contact-subtitle" id="contact-subtitle"&gt;Interested in partnering with us or learning more about our technology? We'd love to hear from you.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;form id="contact-form"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="form-group"&gt;&lt;label for="name"&gt;Name&lt;/label&gt; &lt;input type="text" id="name" name="name" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="form-group"&gt;&lt;label for="email"&gt;Email&lt;/label&gt; &lt;input type="email" id="email" name="email" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="form-group"&gt;&lt;label for="organization"&gt;Organization&lt;/label&gt; &lt;input type="text" id="organization" name="organization" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;div class="form-group"&gt;&lt;label for="message"&gt;Message&lt;/label&gt; &lt;textarea id="message" name="message" required&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>&lt;/div&gt;&lt;button type="submit" class="submit-btn"&gt;Send Message&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="success-message" id="success-message"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">     </span>Thank you for your message! We'll get back to you soon.</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">   </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const defaultConfig = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background_color: "#ffffff",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>surface_color: "#F8FAFC",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text_color: "#0A1A2F",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>primary_action_color: "#157ABC",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>secondary_action_color: "#475569",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font_family: "Inter",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font_size: 16,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>hero_tagline: "Nodal AI for Tracking Health and Risk Assessment",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>hero_subtitle: "Built on cutting-edge research and real-world health data, NATHRA uses advanced AI to help health systems shift from treatment to prevention.",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>why_title: "Why NATHRA",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>why_statement: "Despite massive spending, healthcare remains reactive — diagnosing and treating too late.",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>tech_title: "Our Technology",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>impact_title: "Our Impact",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>contact_title: "Contact Us",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>contact_subtitle: "Ready to learn more about how NATHRA can transform healthcare in your organization? Get in touch with us today."</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>async function onConfigChange(config) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const baseSize = config.font_size || defaultConfig.font_size;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const customFont = config.font_family || defaultConfig.font_family;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const baseFontStack = 'Inter, sans-serif';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const titleFontStack = 'Red Hat Display, sans-serif';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.body.style.background = `linear-gradient(180deg, ${config.background_color || defaultConfig.background_color} 0%, ${config.surface_color || defaultConfig.surface_color} 100%)`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.body.style.color = config.text_color || defaultConfig.text_color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.body.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.body.style.fontSize = `${baseSize}px`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const header = document.querySelector('.header');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>header.style.background = `rgba(255, 255, 255, 0.95)`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const logo = document.querySelector('.logo');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>logo.style.color = config.text_color || defaultConfig.text_color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>logo.style.fontFamily = `${customFont}, ${titleFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>logo.style.fontSize = `${baseSize * 1.8}px`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const navLinks = document.querySelectorAll('.nav a');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>navLinks.forEach(link =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>link.style.color = config.text_color || defaultConfig.text_color;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>link.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>link.style.fontSize = `${baseSize * 0.95}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const heroTagline = document.getElementById('hero-tagline');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroTagline.textContent = config.hero_tagline || defaultConfig.hero_tagline;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroTagline.style.fontFamily = `${customFont}, ${titleFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroTagline.style.fontSize = `${baseSize * 3.5}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroTagline.style.background = `linear-gradient(135deg, ${config.text_color || defaultConfig.text_color} 0%, ${config.primary_action_color || defaultConfig.primary_action_color} 100%)`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroTagline.style.webkitBackgroundClip = 'text';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroTagline.style.webkitTextFillColor = 'transparent';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroTagline.style.backgroundClip = 'text';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const heroSubtitle = document.getElementById('hero-subtitle');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroSubtitle.textContent = config.hero_subtitle || defaultConfig.hero_subtitle;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroSubtitle.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroSubtitle.style.fontSize = `${baseSize * 1.25}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heroSubtitle.style.color = config.secondary_action_color || defaultConfig.secondary_action_color;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const sectionTitles = document.querySelectorAll('.section-title');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>sectionTitles.forEach(title =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>title.style.fontFamily = `${customFont}, ${titleFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>title.style.fontSize = `${baseSize * 2.5}px`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>title.style.color = config.text_color || defaultConfig.text_color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('why-title').textContent = config.why_title || defaultConfig.why_title;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('tech-title').textContent = config.tech_title || defaultConfig.tech_title;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('impact-title').textContent = config.impact_title || defaultConfig.impact_title;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('contact-title').textContent = config.contact_title || defaultConfig.contact_title;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const statNumbers = document.querySelectorAll('.stat-number');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>statNumbers.forEach(num =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>num.style.fontFamily = `${customFont}, ${titleFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>num.style.fontSize = `${baseSize * 3}px`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>num.style.color = config.primary_action_color || defaultConfig.primary_action_color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const statLabels = document.querySelectorAll('.stat-label');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>statLabels.forEach(label =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>label.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>label.style.fontSize = `${baseSize * 1.1}px`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>label.style.color = config.secondary_action_color || defaultConfig.secondary_action_color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const statement = document.getElementById('why-statement');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>statement.textContent = config.why_statement || defaultConfig.why_statement;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>statement.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>statement.style.fontSize = `${baseSize * 1.3}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>statement.style.color = config.text_color || defaultConfig.text_color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>statement.style.borderLeftColor = config.primary_action_color || defaultConfig.primary_action_color;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const featureTitles = document.querySelectorAll('.feature-title');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>featureTitles.forEach(title =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>title.style.fontFamily = `${customFont}, ${titleFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>title.style.fontSize = `${baseSize * 1.4}px`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>title.style.color = config.text_color || defaultConfig.text_color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const featureDescriptions = document.querySelectorAll('.feature-description');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>featureDescriptions.forEach(desc =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>desc.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>desc.style.fontSize = `${baseSize}px`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>desc.style.color = config.secondary_action_color || defaultConfig.secondary_action_color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const impactCards = document.querySelectorAll('.impact-card');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>impactCards.forEach(card =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>card.style.background = `linear-gradient(135deg, ${config.primary_action_color || defaultConfig.primary_action_color} 0%, ${config.text_color || defaultConfig.text_color} 100%)`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const impactTitles = document.querySelectorAll('.impact-title');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>impactTitles.forEach(title =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>title.style.fontFamily = `${customFont}, ${titleFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>title.style.fontSize = `${baseSize * 1.5}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const impactDescriptions = document.querySelectorAll('.impact-description');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>impactDescriptions.forEach(desc =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>desc.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>desc.style.fontSize = `${baseSize}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const contactSubtitle = document.getElementById('contact-subtitle');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>contactSubtitle.textContent = config.contact_subtitle || defaultConfig.contact_subtitle;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>contactSubtitle.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>contactSubtitle.style.fontSize = `${baseSize * 1.1}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>contactSubtitle.style.color = config.secondary_action_color || defaultConfig.secondary_action_color;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const contactContainer = document.querySelector('.contact-container');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>contactContainer.style.borderColor = config.primary_action_color || defaultConfig.primary_action_color;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const labels = document.querySelectorAll('.form-group label');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>labels.forEach(label =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>label.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>label.style.fontSize = `${baseSize * 0.95}px`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>label.style.color = config.text_color || defaultConfig.text_color;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const inputs = document.querySelectorAll('.form-group input, .form-group textarea');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inputs.forEach(input =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>input.style.fontFamily = `${customFont}, ${baseFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>input.style.fontSize = `${baseSize}px`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const submitBtn = document.querySelector('.submit-btn');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>submitBtn.style.background = `linear-gradient(135deg, ${config.primary_action_color || defaultConfig.primary_action_color} 0%, ${config.text_color || defaultConfig.text_color} 100%)`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>submitBtn.style.fontFamily = `${customFont}, ${titleFontStack}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>submitBtn.style.fontSize = `${baseSize * 1.1}px`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (window.elementSdk) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>window.elementSdk.init({</p>
+<p class="p1"><span class="Apple-converted-space">        </span>defaultConfig,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>onConfigChange,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>mapToCapabilities: (config) =&gt; ({</p>
+<p class="p1"><span class="Apple-converted-space">          </span>recolorables: [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">              </span>get: () =&gt; config.background_color || defaultConfig.background_color,</p>
+<p class="p1"><span class="Apple-converted-space">              </span>set: (value) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>config.background_color = value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>window.elementSdk.setConfig({ background_color: value });</p>
+<p class="p1"><span class="Apple-converted-space">              </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">              </span>get: () =&gt; config.surface_color || defaultConfig.surface_color,</p>
+<p class="p1"><span class="Apple-converted-space">              </span>set: (value) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>config.surface_color = value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>window.elementSdk.setConfig({ surface_color: value });</p>
+<p class="p1"><span class="Apple-converted-space">              </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">              </span>get: () =&gt; config.text_color || defaultConfig.text_color,</p>
+<p class="p1"><span class="Apple-converted-space">              </span>set: (value) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>config.text_color = value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>window.elementSdk.setConfig({ text_color: value });</p>
+<p class="p1"><span class="Apple-converted-space">              </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">              </span>get: () =&gt; config.primary_action_color || defaultConfig.primary_action_color,</p>
+<p class="p1"><span class="Apple-converted-space">              </span>set: (value) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>config.primary_action_color = value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>window.elementSdk.setConfig({ primary_action_color: value });</p>
+<p class="p1"><span class="Apple-converted-space">              </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>},</p>
+<p class="p1"><span class="Apple-converted-space">            </span>{</p>
+<p class="p1"><span class="Apple-converted-space">              </span>get: () =&gt; config.secondary_action_color || defaultConfig.secondary_action_color,</p>
+<p class="p1"><span class="Apple-converted-space">              </span>set: (value) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>config.secondary_action_color = value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>window.elementSdk.setConfig({ secondary_action_color: value });</p>
+<p class="p1"><span class="Apple-converted-space">              </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>borderables: [],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>fontEditable: {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>get: () =&gt; config.font_family || defaultConfig.font_family,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>set: (value) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">              </span>config.font_family = value;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>window.elementSdk.setConfig({ font_family: value });</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>},</p>
+<p class="p1"><span class="Apple-converted-space">          </span>fontSizeable: {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>get: () =&gt; config.font_size || defaultConfig.font_size,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>set: (value) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">              </span>config.font_size = value;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>window.elementSdk.setConfig({ font_size: value });</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>mapToEditPanelValues: (config) =&gt; new Map([</p>
+<p class="p1"><span class="Apple-converted-space">          </span>["hero_tagline", config.hero_tagline || defaultConfig.hero_tagline],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>["why_title", config.why_title || defaultConfig.why_title],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>["why_statement", config.why_statement || defaultConfig.why_statement],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>["tech_title", config.tech_title || defaultConfig.tech_title],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>["impact_title", config.impact_title || defaultConfig.impact_title],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>["contact_title", config.contact_title || defaultConfig.contact_title],</p>
+<p class="p1"><span class="Apple-converted-space">          </span>["contact_subtitle", config.contact_subtitle || defaultConfig.contact_subtitle]</p>
+<p class="p1"><span class="Apple-converted-space">        </span>])</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('contact-form').addEventListener('submit', function(e) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.preventDefault();</p>
+<p class="p2"><span class="Apple-converted-space">      </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const form = e.target;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const successMessage = document.getElementById('success-message');</p>
+<p class="p2"><span class="Apple-converted-space">      </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// Capture form data</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const formData = {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>name: form.name.value,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>email: form.email.value,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>organization: form.organization.value,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>message: form.message.value,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>timestamp: new Date().toISOString()</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p2"><span class="Apple-converted-space">      </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// Log the message data (you can see this in browser console)</p>
+<p class="p1"><span class="Apple-converted-space">      </span>console.log('Contact Form Submission:', formData);</p>
+<p class="p2"><span class="Apple-converted-space">      </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// Display the captured data in the success message</p>
+<p class="p1"><span class="Apple-converted-space">      </span>successMessage.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Thank you for your message!&lt;/strong&gt;&lt;br&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Name:&lt;/strong&gt; ${formData.name}&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Email:&lt;/strong&gt; ${formData.email}&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Organization:&lt;/strong&gt; ${formData.organization}&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Message:&lt;/strong&gt; ${formData.message}&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;strong&gt;Submitted:&lt;/strong&gt; ${new Date(formData.timestamp).toLocaleString()}&lt;br&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>We'll get back to you soon!</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`;</p>
+<p class="p2"><span class="Apple-converted-space">      </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>form.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>successMessage.style.display = 'block';</p>
+<p class="p2"><span class="Apple-converted-space">      </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>form.reset();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>form.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>successMessage.style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>successMessage.innerHTML = 'Thank you for your message! We\'ll get back to you soon.';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, 8000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.querySelectorAll('.nav a').forEach(anchor =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>anchor.addEventListener('click', function(e) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const targetId = this.getAttribute('href').substring(1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const targetSection = document.getElementById(targetId);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (targetSection) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>targetSection.scrollIntoView({ behavior: 'smooth' });</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space"> </span>&lt;script&gt;(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99a491b750848bd4',t:'MTc2MjQzMTg4MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&amp;&amp;(document.onreadystatechange=e,c())}}}})();&lt;/script&gt;&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
